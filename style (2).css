@@ -1,0 +1,12 @@
+:root{color-scheme:light dark;--bg:#eef1f4;--card:#fff;--ink:#14212b;--blue:#005aa7}
+@media(prefers-color-scheme:dark){:root{--bg:#101820;--card:#1c2833;--ink:#eef1f4}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;background:var(--bg);color:var(--ink);font:17px/1.5 "Trebuchet MS",sans-serif}
+main{max-width:560px;margin:auto}
+progress{width:100%;accent-color:var(--blue)}
+.pic{text-align:center;margin:16px}
+.pic svg{width:140px}.small svg{width:60px}.emoji{font-size:90px}
+button{display:block;width:100%;margin:10px 0;padding:14px;font:inherit;text-align:left;border:2px solid var(--blue);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.go{background:var(--blue);color:#fff;text-align:center}
+.score{font-size:2.2rem;font-weight:700;margin:0}
+li{margin-bottom:12px}
